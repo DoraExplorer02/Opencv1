@@ -1,0 +1,60 @@
+{
+  "data_dir": "",
+  "sample_interval_sec": 5,
+  "idle_threshold_sec": 120,
+  "away_threshold_sec": 600,
+  "screen_change_threshold": 1.5,
+
+  "save_screenshots": true,
+  "screenshot_every_sec": 60,
+  "screenshot_width": 960,
+  "screenshot_retention_days": 3,
+
+  "daily_goal_percent": 70,
+  "daily_focus_hours": 4,
+  "neutral_weight": 0.5,
+  "reminder_minutes": 60,
+  "drift_nudge_minutes": 10,
+
+  "focus_minutes": 25,
+  "break_minutes": 5,
+  "focus_drift_nudge_minutes": 2,
+  "break_reminder_minutes": 60,
+  "daily_summary_time": "21:00",
+  "idle_nudge_minutes": 5,
+
+  "camera_enabled": false,
+  "camera_index": 0,
+  "camera_interval_sec": 60,
+  "desk_away_nudge_minutes": 5,
+  "sleepy_checks": 4,
+  "phone_confidence": 0.35,
+
+  "off_task_alarm_minutes": 30,
+  "off_task_grace_minutes": 2,
+  "alarm_beep_every_sec": 3,
+
+  "links": {
+    "Focus music (lofi)": "https://www.youtube.com/watch?v=jfKfPfyJRdk",
+    "Google Calendar": "https://calendar.google.com",
+    "Google Keep notes": "https://keep.google.com",
+    "Windows Do Not Disturb": "ms-settings:notifications",
+    "Documents folder": "%USERPROFILE%\\Documents"
+  },
+
+  "categories": {
+    "allow": ["study", "lofi", "lecture", "tutorial", "course"],
+    "distracting": [
+      "youtube", "netflix", "prime video", "hotstar", "instagram", "facebook",
+      "reddit", "tiktok", "twitch", "spotify", "steam", "epicgameslauncher"
+    ],
+    "productive": [
+      "code.exe", "pycharm", "visual studio", "excel", "winword", "powerpnt",
+      "outlook", "teams", "notion", "obsidian", "windowsterminal", "powershell",
+      "cmd.exe", "github", "stack overflow", "chatgpt", "claude", "google docs",
+      "google sheets", "slack", "zoom", "figma", "canva", "linkedin", "packt",
+      "onenote", "acrobat", ".pdf", "kindle", "coursera", "udemy", "khan academy",
+      "leetcode", "geeksforgeeks", "wikipedia", "lecture", "notes"
+    ]
+  }
+}
